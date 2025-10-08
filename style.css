@@ -1,0 +1,17 @@
+body{
+    background-color: rgb(25, 29, 18);
+}
+h1{
+    color: yellow;
+}
+h3{
+    background-color: black;
+    font-size: 3rem;
+    color: whitesmoke;
+}
+p{
+    background-color: gray;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 2rem;
+    color: orange;
+}
